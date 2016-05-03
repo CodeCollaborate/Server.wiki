@@ -4,7 +4,7 @@
 
 We use MySQL to store the data on our server that is inherently relational. The major relationships we're modeling are user *has permission on* projects, user *owns* projects, and project *contains* files.
 
-![MySQL Schema][mysql]
+![MySQL Schema](https://raw.githubusercontent.com/wiki/CodeCollaborate/Server/Documentation/Images/MySQL Diagram.png)
 
 ***
 
@@ -26,6 +26,3 @@ file1 = {
 }
 ```
 where 'file1' is this FileID of this file.
-
-
-[mysql]: https://raw.githubusercontent.com/wiki/CodeCollaborate/Server/Documentation/Images/MySQL Diagram.png "MySQL Schema"
