@@ -1,5 +1,3 @@
-<h1>Databases</h1>
-
 <h5>MySQL</h5>
 
 We use MySQL to store the data on our server that is inherently relational. The major relationships we're modeling are user *has permission on* projects, user *owns* projects, and project *contains* files.
