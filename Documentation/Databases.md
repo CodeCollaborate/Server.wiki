@@ -28,4 +28,4 @@ file1 = {
 where 'file1' is this FileID of this file.
 
 
-[mysql]: https://github.com/CodeCollaborate/server/raw/prod/ "Logo Title Text 2"
+[mysql]: https://github.com/CodeCollaborate/server/raw/prod/ "MySQL Schema"
