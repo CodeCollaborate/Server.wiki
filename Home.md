@@ -1,1 +1,1 @@
-Welcome to the CodeCollaborate wiki!
+Welcome to the CodeCollaborate server wiki!
